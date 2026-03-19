@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/btnProjects"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Проекты"/>
+
+    <Button
+        android:id="@+id/btnStages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Этапы"/>
+
+    <Button
+        android:id="@+id/btnCosts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Затраты"/>
+
+    <Button
+        android:id="@+id/btnExecutors"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Исполнители"/>
+</LinearLayout>

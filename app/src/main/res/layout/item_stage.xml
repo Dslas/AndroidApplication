@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/textViewId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ID: "
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textViewProjectId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ID Проекта: "
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textViewWorkId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ID Работы: "
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textViewStartDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Дата начала: "
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textViewEndDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Дата завершения: "
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textViewResponsible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ответственный: "
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textViewPosition"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Должность: "
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textViewStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Статус: "
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textViewDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Описание: "
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/buttonEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Изменить" />
+</LinearLayout>

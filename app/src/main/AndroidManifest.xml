@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.diplom">
+
+    <!-- Разрешение на доступ к Интернету -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Diplom"
+        android:networkSecurityConfig="@xml/network_security_config"> <!-- Добавлено для разрешения незащищенных соединений -->
+
+        <activity android:name=".MainActivity"
+            android:exported="true"> <!-- Основная активность -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ProjectsActivity"
+            android:exported="false" /> <!-- Если не предназначена для запуска из других приложений -->
+        <activity android:name=".EditProjectActivity"
+            android:exported="false" />
+        <activity android:name=".StagesActivity"
+            android:exported="false" />
+        <activity android:name=".EditStageActivity"
+            android:exported="false" />
+        <activity android:name=".ExecutorsActivity"
+            android:exported="false" />
+        <activity android:name=".EditExecutorActivity"
+            android:exported="false" />
+        <activity android:name=".CostsActivity"
+            android:exported="false" />
+        <activity android:name=".EditCostActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
